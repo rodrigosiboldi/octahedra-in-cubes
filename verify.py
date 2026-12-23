@@ -93,7 +93,7 @@ def main():
     with (root / "results.csv").open(encoding="utf8",newline="") as file:
         for record in csv.DictReader(file):
             kind,n = record["kind"],int(record["n"])
-            if kind=="tri":
+            if kind in ("tri", "tricosqu", "tricovcir", "sqcovcir"):
                 continue  # Covering is a different problem.
             upper = verify(kind,n,data.pop(f"{kind}_{n}"))
             if upper != record["verified_upper"]:

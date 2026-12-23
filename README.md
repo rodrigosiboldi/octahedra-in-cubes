@@ -41,13 +41,18 @@ The + sign indicates a truncated decimal. The previous values come from the snap
 | Tetrahedra | 29 | 1.81298+ | 1.80915+ | Julien Jacquet |
 | Tetrahedra | 30 | 1.83153+ | 1.82750+ | Julien Jacquet |
 
-## 84 credited entries
+## 164 solutions across six tables
 
-The three tables credited **84 entries** to me, including the 24 improvements above. The other 60 extended the tables.
+The Packing Center credits me with 64 cube packings and 100 planar coverings. Of these 164 solutions, 24 improved existing records and 140 extended the tables.
 
 - [30 octahedron packings](https://erich-friedman.github.io/packing/octincub/) · 10 improvements and 20 new entries.
 - [34 tetrahedron packings](https://erich-friedman.github.io/packing/tetincub/) · 14 improvements and 20 new entries.
-- [20 triangle coverings](https://erich-friedman.github.io/packing/tricovtri/) · 20 new entries. Here the goal is to maximize the side of the covered triangle. Overlaps are allowed.
+- [Triangles covering a triangle](https://erich-friedman.github.io/packing/tricovtri/) · 20 new entries.
+- [Triangles covering a square](https://erich-friedman.github.io/packing/tricosqu/) · 32 new entries.
+- [Triangles covering a circle](https://erich-friedman.github.io/packing/tricovcir/) · 31 new entries.
+- [Squares covering a circle](https://erich-friedman.github.io/packing/sqcovcir/) · 17 new entries.
+
+For circle coverings, the value in `listed_side` is the radius. The 24-triangle case is listed as trivial and excluded from the count.
 
 ## Verify the cube packings
 
@@ -57,7 +62,7 @@ Run this command with Python 3.9 or newer. No external dependencies are required
 python verify.py
 ```
 
-The verifier checks edges and diagonals, finds separating planes for all **38,760 pairs** and bounds the occupied space using integers and fractions. [witnesses.json](witnesses.json) contains the centers and rotations for all 64 packings. The [84-entry register](results.csv) distinguishes the listed value from the verified upper bound, which includes a small allowance for center separation. Exact expressions in the table are quoted from Friedman. The checks establish feasibility and the 24 improvements. Global optimality and the planar coverings are outside the scope of this verifier.
+The verifier checks edges and diagonals, finds separating planes for all **38,760 pairs** and bounds the occupied space using integers and fractions. [witnesses.json](witnesses.json) contains the centers and rotations for all 64 packings. The [164-entry register](results.csv) distinguishes the listed value from the verified upper bound, which includes a small allowance for center separation. Exact expressions in the table are quoted from Friedman. The checks establish feasibility and the 24 improvements. Global optimality and the planar coverings are outside the scope of this verifier.
 
 ## Method and data
 

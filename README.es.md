@@ -41,13 +41,18 @@ El signo + indica que la tabla corta los decimales. La comparación usa la captu
 | Tetraedros | 29 | 1,81298+ | 1,80915+ | Julien Jacquet |
 | Tetraedros | 30 | 1,83153+ | 1,82750+ | Julien Jacquet |
 
-## 84 resultados con atribución
+## 164 soluciones en seis tablas
 
-Las tres tablas acreditaron **84 entradas** a mi nombre. Las 24 mejoras anteriores forman parte de ese total. Las otras 60 ampliaron las tablas.
+El Packing Center me acredita 64 empaquetamientos en cubos y 100 coberturas planas. De esas 164 soluciones, 24 mejoraron récords y 140 ampliaron las tablas.
 
 - [30 empaquetamientos de octaedros](https://erich-friedman.github.io/packing/octincub/) · 10 mejoras y 20 entradas nuevas.
 - [34 empaquetamientos de tetraedros](https://erich-friedman.github.io/packing/tetincub/) · 14 mejoras y 20 entradas nuevas.
-- [20 coberturas de triángulos](https://erich-friedman.github.io/packing/tricovtri/) · 20 entradas nuevas. Acá se maximiza el lado del triángulo cubierto y se permiten superposiciones.
+- [Triángulos sobre un triángulo](https://erich-friedman.github.io/packing/tricovtri/) · 20 entradas nuevas.
+- [Triángulos sobre un cuadrado](https://erich-friedman.github.io/packing/tricosqu/) · 32 entradas nuevas.
+- [Triángulos sobre un círculo](https://erich-friedman.github.io/packing/tricovcir/) · 31 entradas nuevas.
+- [Cuadrados sobre un círculo](https://erich-friedman.github.io/packing/sqcovcir/) · 17 entradas nuevas.
+
+En las coberturas de círculos, la columna `listed_side` indica el radio. El caso de 24 triángulos figura como trivial y queda fuera del recuento.
 
 ## Cómo verificar los cubos
 
@@ -57,7 +62,7 @@ Con Python 3.9 o posterior, sin dependencias externas, ejecutá
 python verify.py
 ```
 
-El programa comprueba las aristas y diagonales, separa los **38.760 pares de piezas** mediante planos y mide el espacio ocupado. Usa enteros y fracciones. Los 64 casos y sus rotaciones están en [witnesses.json](witnesses.json). El [registro de las 84 entradas](results.csv) distingue la cifra de Friedman de la cota superior verificada, que incluye un pequeño margen entre centros. Las expresiones exactas que figuran en la tabla proceden de Friedman. La prueba comprueba que las piezas caben y que los 24 lados mejoran las marcas anteriores. No establece el mínimo global ni verifica las coberturas planas.
+El programa comprueba las aristas y diagonales, separa los **38.760 pares de piezas** mediante planos y mide el espacio ocupado. Usa enteros y fracciones. Los 64 casos y sus rotaciones están en [witnesses.json](witnesses.json). El [registro de las 164 entradas](results.csv) distingue la cifra de Friedman de la cota superior verificada, que incluye un pequeño margen entre centros. Las expresiones exactas que figuran en la tabla proceden de Friedman. La prueba comprueba que las piezas caben y que los 24 lados mejoran las marcas anteriores. No establece el mínimo global ni verifica las coberturas planas.
 
 ## Método y datos
 
