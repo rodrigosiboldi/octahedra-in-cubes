@@ -1,0 +1,85 @@
+kind,n,previous_side,previous_credit,listed_side,verified_upper,type
+oct,16,2.46186,Rodrigo Siboldi,√6 = 2.44948+,2.449489818,improvement
+oct,17,2.47487,Haowei Lin,2.46503+,2.465030998,improvement
+oct,18,2.48257,Ríain Walsh,2.47976+,2.479761984,improvement
+oct,19,2.52683,Ríain Walsh,2.52666+,2.526667900,improvement
+oct,20,2.57792,Ríain Walsh,2.56736+,2.567363328,improvement
+oct,21,2.58957,Sam Scott,2.58673+,2.586735656,improvement
+oct,22,2.60591,Ríain Walsh,2.60492+,2.604926275,improvement
+oct,28,2.75738,Ríain Walsh,2.73414+,2.734146287,improvement
+oct,29,2.84991,Rodrigo Siboldi,2√2 = 2.82842+,2.828427305,improvement
+oct,30,2.89186,Ríain Walsh,2.88604+,2.886045519,improvement
+oct,31,,,2.93038+,2.930389407,extension
+oct,32,,,2.98780+,2.987800098,extension
+oct,33,,,3.02243+,3.022433596,extension
+oct,34,,,3.05193+,3.051931153,extension
+oct,35,,,3.08433+,3.084332900,extension
+oct,36,,,3.10927+,3.109277747,extension
+oct,37,,,3.12880+,3.128809086,extension
+oct,38,,,3.15371+,3.153719522,extension
+oct,39,,,3.17978+,3.179786721,extension
+oct,40,,,3.19964+,3.199644381,extension
+oct,41,,,3.22031+,3.220315390,extension
+oct,42,,,3.23068+,3.230686716,extension
+oct,43,,,3.25692+,3.256923981,extension
+oct,44,,,3.26598+,3.265986761,extension
+oct,45,,,3.26819+,3.268197910,extension
+oct,46,,,3.27324+,3.273243544,extension
+oct,47,,,3.28373+,3.283734492,extension
+oct,48,,,3.28668+,3.286683822,extension
+oct,49,,,3.33698+,3.336980721,extension
+oct,50,,,3.36191+,3.361919348,extension
+tet,10,1.37141,Ríain Walsh,1.36738+,1.367383598,improvement
+tet,17,1.57225,Julien Jacquet,1.57196+,1.571967918,improvement
+tet,18,1.59767,Julien Jacquet,1.59500+,1.595003969,improvement
+tet,19,1.61825,Julien Jacquet,1.61696+,1.616964330,improvement
+tet,21,1.65364,Julien Jacquet,1.64971+,1.649717732,improvement
+tet,22,1.66899,Julien Jacquet,1.66672+,1.666725880,improvement
+tet,23,1.71487,Ríain Walsh,1.68501+,1.685011003,improvement
+tet,24,1.70138,Julien Jacquet,1.70107+,1.701078645,improvement
+tet,25,1.73112,Julien Jacquet,1.72927+,1.729271737,improvement
+tet,26,1.74808,Julien Jacquet,1.74727+,1.747277221,improvement
+tet,27,1.76990,Julien Jacquet,1.76344+,1.763444944,improvement
+tet,28,1.79383,Julien Jacquet,1.78898+,1.788980795,improvement
+tet,29,1.81298,Julien Jacquet,1.80915+,1.809155542,improvement
+tet,30,1.83153,Julien Jacquet,1.82750+,1.827500462,improvement
+tet,31,,,1.84273+,1.842733812,extension
+tet,32,,,1.86799+,1.867997499,extension
+tet,33,,,1.88844+,1.888443347,extension
+tet,34,,,1.90311+,1.903117090,extension
+tet,35,,,1.91863+,1.918632663,extension
+tet,36,,,1.93504+,1.935043229,extension
+tet,37,,,1.94801+,1.948016387,extension
+tet,38,,,1.96705+,1.967053798,extension
+tet,39,,,1.98280+,1.982804885,extension
+tet,40,,,2.00067+,2.000672538,extension
+tet,41,,,2.01899+,2.018998786,extension
+tet,42,,,2.03402+,2.034023388,extension
+tet,43,,,2.04651+,2.046518785,extension
+tet,44,,,2.06217+,2.062173013,extension
+tet,45,,,2.07577+,2.075773850,extension
+tet,46,,,2.09017+,2.090178638,extension
+tet,47,,,2.10438+,2.104382685,extension
+tet,48,,,2.11473+,2.114731396,extension
+tet,49,,,2.12565+,2.125657209,extension
+tet,50,,,2.14222+,2.142221313,extension
+tri,27,,,31/6 = 5.16666+,,extension
+tri,28,,,26/5 = 5.2,,extension
+tri,29,,,16/3 = 5.33333+,,extension
+tri,30,,,27/5 = 5.4,,extension
+tri,31,,,11/2 = 5.5,,extension
+tri,32,,,28/5 = 5.6,,extension
+tri,33,,,17/3 = 5.66666+,,extension
+tri,34,,,29/5 = 5.8,,extension
+tri,35,,,35/6 = 5.83333+,,extension
+tri,38,,,43/7 = 6.14285+,,extension
+tri,39,,,37/6 = 6.16666+,,extension
+tri,40,,,44/7 = 6.28571+,,extension
+tri,41,,,19/3 = 6.33333+,,extension
+tri,42,,,45/7 = 6.42857+,,extension
+tri,43,,,13/2 = 6.5,,extension
+tri,44,,,46/7 = 6.57142+,,extension
+tri,45,,,20/3 = 6.66666+,,extension
+tri,46,,,47/7 = 6.71428+,,extension
+tri,47,,,41/6 = 6.83333+,,extension
+tri,48,,,48/7 = 6.85714+,,extension

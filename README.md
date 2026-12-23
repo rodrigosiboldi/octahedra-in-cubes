@@ -1,34 +1,68 @@
-# Packing 16 and 29 regular octahedra into smaller cubes
+# 24 improvements to published packing records
 
-**Rodrigo Siboldi · December 2026** · [Packing Center entries 16 and 29](https://erich-friedman.github.io/packing/octincub/) · [Español](README.es.md)
+**Rodrigo Siboldi · 23 December 2026** · [Explore in 3D](https://rodrigosiboldi.com/octahedra.html) · [Español](README.es.md)
 
-How small can a cube be if it has to hold 29 regular octahedra, each with edge length 1? Each piece can move and rotate. All pieces must stay inside the cube, and their interiors must be disjoint.
+I improved **24 existing records in Erich Friedman’s Packing Center**, ten for octahedra and fourteen for tetrahedra. In 22 cases I improved on another contributor’s result. In the other two I beat my own earlier packings of 16 and 29 octahedra.
 
-This project improved two previously listed cube side lengths. Erich Friedman's Packing Center credited both configurations to Rodrigo Siboldi in December 2026.
+The challenge is to fit regular solids with unit edges inside the smallest possible cube. For 23 tetrahedra I reduced the listed side length from **1.71487+ to 1.68501+**, a reduction of roughly 5.1% in volume.
 
-| 16 octahedra | 29 octahedra |
+| 23 tetrahedra | 29 octahedra |
 |:---:|:---:|
-| ![Packing of 16 octahedra](16.gif) | ![Packing of 29 octahedra](29.gif) |
-| Previous listing 2.46211+ | Previous listing 2.85384+ |
-| **Verified side < 2.46186975** | **Verified side < 2.84991226** |
-| 120 pairs checked | 406 pairs checked |
+| ![23 tetrahedra in a cube](tet-23.gif) | ![29 octahedra in a cube](29.gif) |
 
-These are upper bounds. The smallest possible cube for each case remains a separate question.
+## All 24 improvements
 
-## Reproduce the verification
+The + sign indicates a truncated decimal. The previous values come from the snapshot saved immediately before the second submission. Live tables may change.
 
-Run the following command with Python 3.9 or newer. No packages or network access are required.
+| Solid | Count | Previous side | New listed side | Previous contributor |
+|---|---:|---:|---:|---|
+| Octahedra | 16 | 2.46186+ | √6 = 2.44948+ | Rodrigo Siboldi |
+| Octahedra | 17 | 2.47487+ | 2.46503+ | Haowei Lin |
+| Octahedra | 18 | 2.48257+ | 2.47976+ | Ríain Walsh |
+| Octahedra | 19 | 2.52683+ | 2.52666+ | Ríain Walsh |
+| Octahedra | 20 | 2.57792+ | 2.56736+ | Ríain Walsh |
+| Octahedra | 21 | 2.58957+ | 2.58673+ | Sam Scott |
+| Octahedra | 22 | 2.60591+ | 2.60492+ | Ríain Walsh |
+| Octahedra | 28 | 2.75738+ | 2.73414+ | Ríain Walsh |
+| Octahedra | 29 | 2.84991+ | 2√2 = 2.82842+ | Rodrigo Siboldi |
+| Octahedra | 30 | 2.89186+ | 2.88604+ | Ríain Walsh |
+| Tetrahedra | 10 | 1.37141+ | 1.36738+ | Ríain Walsh |
+| Tetrahedra | 17 | 1.57225+ | 1.57196+ | Julien Jacquet |
+| Tetrahedra | 18 | 1.59767+ | 1.59500+ | Julien Jacquet |
+| Tetrahedra | 19 | 1.61825+ | 1.61696+ | Julien Jacquet |
+| Tetrahedra | 21 | 1.65364+ | 1.64971+ | Julien Jacquet |
+| Tetrahedra | 22 | 1.66899+ | 1.66672+ | Julien Jacquet |
+| Tetrahedra | 23 | 1.71487+ | 1.68501+ | Ríain Walsh |
+| Tetrahedra | 24 | 1.70138+ | 1.70107+ | Julien Jacquet |
+| Tetrahedra | 25 | 1.73112+ | 1.72927+ | Julien Jacquet |
+| Tetrahedra | 26 | 1.74808+ | 1.74727+ | Julien Jacquet |
+| Tetrahedra | 27 | 1.76990+ | 1.76344+ | Julien Jacquet |
+| Tetrahedra | 28 | 1.79383+ | 1.78898+ | Julien Jacquet |
+| Tetrahedra | 29 | 1.81298+ | 1.80915+ | Julien Jacquet |
+| Tetrahedra | 30 | 1.83153+ | 1.82750+ | Julien Jacquet |
+
+## 84 credited entries
+
+The three tables credited **84 entries** to me, including the 24 improvements above. The other 60 extended the tables.
+
+- [30 octahedron packings](https://erich-friedman.github.io/packing/octincub/) · 10 improvements and 20 new entries.
+- [34 tetrahedron packings](https://erich-friedman.github.io/packing/tetincub/) · 14 improvements and 20 new entries.
+- [20 triangle coverings](https://erich-friedman.github.io/packing/tricovtri/) · 20 new entries. Here the goal is to maximize the side of the covered triangle. Overlaps are allowed.
+
+## Verify the cube packings
+
+Run this command with Python 3.9 or newer. No external dependencies are required.
 
 ```sh
-python verificar_octaedros.py
+python verify.py
 ```
 
-The script checks every edge and diagonal, finds a separating plane for each of the 526 pairs across the two cases, and bounds the cube side from the coordinate ranges. All comparisons use exact integers or fractions.
+The verifier checks edges and diagonals, finds separating planes for all **38,760 pairs** and bounds the occupied space using integers and fractions. [witnesses.json](witnesses.json) contains the centers and rotations for all 64 packings. The [84-entry register](results.csv) distinguishes the listed value from the verified upper bound, which includes a small allowance for center separation. Exact expressions in the table are quoted from Friedman. The checks establish feasibility and the 24 improvements. Global optimality and the planar coverings are outside the scope of this verifier.
 
-## From search to verification
+## Method and data
 
-The project used Claude to implement and run a numerical search in C++ and Python. It explored positions and rotations, penalized overlap, and refined promising configurations using successive linear programming. A separate verifier developed with OpenAI Codex checks the resulting geometry independently of the search code.
+I directed the search and verification project with AI tools. I used Claude to implement and run a C++ and Python search with overlap penalties and successive linear programming, and Codex to prepare a separate verifier independent of the search code. This repository reproduces the verification.
 
-The main challenge is that a small numerical error can hide a collision. For verification, the distances between centers were increased by factors of 1.00000001 and 1.00000020 for 16 and 29 pieces respectively. The verifier embeds integer coordinates and quaternions that encode these adjusted configurations. It checks the bounds **after** the adjustment.
+Decimal coordinates for visualization · [octahedra](coordinates.txt) · [tetrahedra](tetrahedra.txt) · [triangles](triangles.txt).
 
-[coordinates.txt](coordinates.txt) contains rounded vertex coordinates for visualization. The script uses its embedded data for the exact checks. This repository reproduces the verification of the two results. It does not rerun the optimization.
+The [first submission](https://github.com/rodrigosiboldi/octahedra-in-cubes/tree/0c50c90ad468d4d7ceac8fc83db6eee8707cd35c) and its historical script `verificar_octaedros.py` document the two earlier bounds.
