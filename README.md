@@ -43,7 +43,7 @@ The + sign indicates a truncated decimal. The previous values come from the snap
 
 ## 164 solutions across six tables
 
-The Packing Center credits me with 64 cube packings and 100 planar coverings. Of these 164 solutions, 24 improved existing records and 140 extended the tables.
+In December 2026 the Packing Center published 64 of my cube packings and 100 planar coverings. Of these 164 solutions, 24 improved existing records and 140 extended the tables. The tables are live, so other people keep improving some of them.
 
 - [30 octahedron packings](https://erich-friedman.github.io/packing/octincub/) · 10 improvements and 20 new entries.
 - [34 tetrahedron packings](https://erich-friedman.github.io/packing/tetincub/) · 14 improvements and 20 new entries.

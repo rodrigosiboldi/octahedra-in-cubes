@@ -43,7 +43,7 @@ El signo + indica que la tabla corta los decimales. La comparación usa la captu
 
 ## 164 soluciones en seis tablas
 
-El Packing Center me acredita 64 empaquetamientos en cubos y 100 coberturas planas. De esas 164 soluciones, 24 mejoraron récords y 140 ampliaron las tablas.
+En diciembre de 2026 el Packing Center publicó 64 empaquetamientos míos en cubos y 100 coberturas planas. De esas 164 soluciones, 24 mejoraron récords y 140 ampliaron las tablas. Las tablas siguen abiertas y otras personas continúan mejorando algunas.
 
 - [30 empaquetamientos de octaedros](https://erich-friedman.github.io/packing/octincub/) · 10 mejoras y 20 entradas nuevas.
 - [34 empaquetamientos de tetraedros](https://erich-friedman.github.io/packing/tetincub/) · 14 mejoras y 20 entradas nuevas.
